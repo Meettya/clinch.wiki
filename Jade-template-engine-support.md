@@ -2,7 +2,7 @@
 
 At now **clinch** support [Jade](https://github.com/visionmedia/jade) template engine.
 
-**Important about templates itself** - all templates MUST be created with `self`-prefixed variables. Sorry, no `with` anymore.
+**Important about templates itself** - all templates MUST be used with `self`-prefixed variables. Sorry, no `with` anymore.
 
 Correct template
 ````
