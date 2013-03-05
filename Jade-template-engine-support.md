@@ -15,6 +15,8 @@ Thats all. Just `require()` jade template and **clinch** will build client-mode 
 
 In browser it must to be included Jade's `./runtime.js`, and all Jade features will work - includes, filters and all others.
 
+See [on-line example](http://meettya.github.com/clinch_demo/greater_example.html) of working bundled jade template
+
 But it exists one little things to warn about - our first example cant work in node.
 
 Node.js cant handele `require()` '.jade' files.
