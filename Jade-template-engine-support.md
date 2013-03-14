@@ -2,9 +2,13 @@
 
 At now **clinch** support [Jade](https://github.com/visionmedia/jade) template engine.
 
-**Important about templates itself** - all templates MUST be used with `self`-prefixed variables. Sorry, no `with` anymore.
+**Important about templates itself** - by default all templates MUST be used with `self`-prefixed variables. If you like to use `with`-magic - change jade compiler settings.
 
-Correct template
+````
+packer = new Clinch jade : {self : off}
+````
+
+Template example
 ````
 p Hello #{self.name}!!!
 ````
