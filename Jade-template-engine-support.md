@@ -4,23 +4,23 @@ At now **clinch** support [Jade](https://github.com/visionmedia/jade) template e
 
 **Important about templates itself** - by default all templates MUST be used with `self`-prefixed variables. If you like to use `with`-magic - change jade compiler settings.
 
-````
+```coffee
 packer = new Clinch jade : {self : off}
-````
+```
 
 Template example
-````
+```jade
 p Hello #{self.name}!!!
-````
+```
 
 Start with simple example
 
-````coffeescript
+```coffee
 module.exports = class JadePowered
   renderData : (data) ->
     template_fn = require './template' # '.jade' extension may be omitted 
     res = template_fn data
-````
+```
 
 Thats all. Just `require()` jade template and **clinch** will build client-mode template and put it in bundle.
 
@@ -34,7 +34,7 @@ Node.js can't handle `require()` '.jade' files.
 
 If it necessary to make dual-headed code, worked in node and in browser, it should be extra works done
 
-````coffeescript
+```coffeescript
 fs = require 'fs'
 jade = require 'jade'
 
@@ -67,6 +67,6 @@ module.exports = class JadePowered
 
 
     res = template_fn data
-````
+```
 
 For worked example and result see './test/test_template_engine.coffee', './test/fixtures/jade_powered'.
