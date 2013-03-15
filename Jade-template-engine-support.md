@@ -30,7 +30,7 @@ See [on-line example](http://meettya.github.com/clinch_demo/greater_example.html
 
 But it exists one little things to warn about - our first example cant work in node.
 
-Node.js cant handele `require()` '.jade' files.
+Node.js can't handle `require()` '.jade' files.
 
 If it necessary to make dual-headed code, worked in node and in browser, it should be extra works done
 
