@@ -1,5 +1,7 @@
 Good news, we are support custom file processor and I introduce it with Handlebars example.
 
+Full worked on-line example see at demo page - [handlebars demo](http://meettya.github.com/clinch_demo/handlebars_example.html).
+
 ## Some preparations
 
 As first - while custom processors is add-on for **clinch** - you are handle all additional modules by yourself.
