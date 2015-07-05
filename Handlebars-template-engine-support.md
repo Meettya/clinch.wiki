@@ -39,6 +39,7 @@ And builder part for clinch it in
     clinch_obj = new Clinch
 
     package_config = 
+      package_name : 'my_package'
       bundle : 
         HandlebarsPowered : "#{__dirname}/handelarsed"
 
@@ -47,7 +48,7 @@ And builder part for clinch it in
       content = Handlebars.precompile data
       cb null, "module.exports = #{content}"
 
-    packer.buldPackage 'my_package', pack_config, (err, data) ->
+    packer.buldPackage pack_config, (err, data) ->
       # process data - save it to file or send it to client as express answer
 
 Add result to browser page (and dont forget for `handlebars.runtime.js`) and use our method:
