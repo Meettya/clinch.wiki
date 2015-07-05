@@ -1,11 +1,15 @@
 # .jade support
 
-At now **clinch** support [Jade](https://github.com/visionmedia/jade) template engine.
+At now **clinch** have [Jade](https://github.com/visionmedia/jade) template engine module [clinch.jade](https://github.com/Meettya/clinch.jade)
 
 **Important about templates itself** - by default all templates MUST be used with `self`-prefixed variables. If you like to use `with`-magic - change jade compiler settings.
 
 ```coffee
-packer = new Clinch jade : {self : off}
+Clinch = require 'clinch'
+clinch_jade = require 'clinch.jade'
+
+packer = new Clinch
+packer.addPlugin clinch_jade self : off
 ```
 
 Template example
